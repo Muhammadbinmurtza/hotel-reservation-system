@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme {
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #0f172a;
+  --color-primary-600: #0b1121;
+  --color-primary-700: #070d18;
+  --color-primary-800: #040810;
+  --color-primary-900: #020408;
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fef3c7;
+  --color-accent-200: #fde68a;
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #d4a843;
+  --color-accent-500: #b8912e;
+  --color-accent-600: #9a7625;
+  --color-accent-700: #7c5d1d;
+  --color-accent-800: #5e4515;
+  --color-accent-900: #402e0d;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: oklch(0.98 0.005 75);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.25 0.05 265);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.965 0.01 75);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.96 0.005 75);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.72 0.12 70);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.92 0.005 75);
+    --input: oklch(0.92 0.005 75);
+    --ring: oklch(0.708 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: oklch(0.85 0.005 75) transparent;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: oklch(0.85 0.005 75); border-radius: 3px; }
